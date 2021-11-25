@@ -17,10 +17,20 @@ I.O.MOD is an integrated to-do list manager app that helps you organize your lif
 ## Teams
 **Van Tran** holds a Bachelor of Science in Computer Science from California State University, East Bay with 3 years of experience focused on learning and working in programming especially the website area. Van started with her partner to develop the I.O.MOD company and was in charge as a product manager. She is responsible for introducing the product to the market and how it will be positioned to buyers. As a product manager, Van is a connection between the product and customer, and also a balance at the intersection of business, technology, and user experience (UX). She represents the strategy behind the product as well as business opportunities. She creates a roadmap across the whole team to empower independent decision-making. Van believes that there is no one way to do things. Therefore, addressing the valuable feature to the customer and keeping the peace between engineering and the design team is a key to growth I.O.MOD and even disrupting an industry.
 
+***
+
+![](https://i.imgur.com/zHZtakj.jpg)
+
 **Santiago Peña** graduated from California State University, East Bay with a Bachelor of Science in Computer Science. With many years of experience working as technical support in Oakland, Santiago is now responsible as a Chief Technology Officer in the I.O.MOD company. As a CTO, he is responsible for managing technology within an organization. Santiago is labeled as the “doer” of the company because he is able to stand up and face the technicalities and potential problems, and solve them quickly. He understands that the evolution of technology is growing faster than a business can implement. Santiago has guided a business through the period of pain by determining which new technologies a business should apply to its current processes to drive continued success. This is also an idea that I.O.MOD has become since everyone always needs to manage everything from miscellaneous thoughts to managing their time in order to organize their life.
- 
+
+***
+
 Every successful business must have a dreamer who is always willing to follow the passion and believe in the idea although people out there say there is no good outcome to start up a tech company. **Shanil Kumar** is a founder and a CEO of I.O.MOD company which is an intuitive planner based on the concept of a module, a digital 'section' containing the details of a personal event or scheduled reminder in order to organize their life and time management. Shanil holds a Bachelor of Science in Computer Science at California State University, East Bay. He has spent many years doing internships as a Technology Specialist for the California Assessment of Student Performance and Progress (CAASPP) at Mt. Eden High School and as a general Technology Consultant. Moreover, Shanil used his time to self-learn and become a freelance basic IT consultant to learn and understand troubleshooting and diagnose hardware/software complications/malfunctions. Technology has been inspiring him and a motivation that makes him want to start a business with his team. He has worked really hard to get here, but this is also going to be a big job transition that is required for a journey that will likely take decades. But Shanil believes that as long as you are eager to keep chasing your passion the outcome of such efforts will be the most fulfilling to your life.
- 
+
+***
+
+![](https://i.imgur.com/QlYoepY.png)
+
 **​​Sean Tran** is a professional software developer at I.O.MOD. He graduated with a Bachelor's Degree of Science from California State University, East Bay. Being in love with coding his whole life, Sean has started working with computers since he was in High school and Middle School. He understands that a startup isn’t the place to be a job worth; if something needs doing, do it. In the super early stages of a startup, Sean Tran is responsible for the bulk of a product's coding as well as a leader of the developer team. He pushes the team to complete the product and update on time before they go public. A good developer is a person who puts himself as a customer and understands the journey they have been through as they build the product that will stand out and explode for the company. The most important thing is to keep making progress towards the vision and try to improve it every day.
 
 
