@@ -37,4 +37,4 @@ We would gauge the activity and success of the application through reviews on th
 
 
 ## Slogan
-We will leave here our company saying: "Planning made easy, but modular".
+We will leave here our company motto: "Planning made easy, but modular".
