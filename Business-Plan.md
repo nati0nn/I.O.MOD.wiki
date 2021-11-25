@@ -16,6 +16,9 @@ I.O.MOD is an integrated to-do list manager app that helps you organize your lif
 
 ## Team
 ### Van Tran
+
+![](https://i.imgur.com/Db4ANVH.jpg)
+
 **Van Tran** holds a Bachelor of Science in Computer Science from California State University, East Bay with 3 years of experience focused on learning and working in programming especially the website area. Van started with her partner to develop the I.O.MOD company and was in charge as a product manager. She is responsible for introducing the product to the market and how it will be positioned to buyers. As a product manager, Van is a connection between the product and customer, and also a balance at the intersection of business, technology, and user experience (UX). She represents the strategy behind the product as well as business opportunities. She creates a roadmap across the whole team to empower independent decision-making. Van believes that there is no one way to do things. Therefore, addressing the valuable feature to the customer and keeping the peace between engineering and the design team is a key to growth I.O.MOD and even disrupting an industry.
 
 ***
