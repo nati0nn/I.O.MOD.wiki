@@ -1,6 +1,6 @@
 Welcome to the I.O.MOD wiki! Here, you will find all of the documentation related to our company concept. To navigate through the different sections, refer to the "Pages" sidebar and the different hyperlinks to each section. Thank you!
 
-Project Contributers:
+Project Contributors:
 - Van Tran
 - Sean Tran
 - Santiago Peña
