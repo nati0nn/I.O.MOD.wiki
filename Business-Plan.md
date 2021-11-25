@@ -1,21 +1,21 @@
-# Company Name
+## Company Name
 
 
 
-# Long-Term Vision
+## Long-Term Vision
 
 
 
-# External Opportunities
+## External Opportunities
 
 
 
-# Teams
+## Teams
 
 
 
-# Strategy
+## Strategy
 
 
 
-# Slogan
+## Slogan
