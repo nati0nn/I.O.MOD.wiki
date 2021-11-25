@@ -30,10 +30,14 @@ On our board, we would like to include the following people:
 
 Marc Benioff is the founder, chairman, and CEO of Salesforce, an enterprise cloud-computing company. Benioff had internships as a programmer at Apple but joined Oracle in the customer service role after he graduated on the advice of his college professors at the University of Southern California. Benioff worked at Oracle for 13 years in various sales, marketing, and product development roles. At 23 years old, he was named Oracle's Rookie of the Year. Three years later, he became the youngest person in the company's history to earn a promotion to the title of vice president. Benioff founded Salesforce in 1999 and defined it as "The End of Software." He has long preached that software as a service is the model that would replace traditional enterprise software. He also created the term "platform as a service" and extended Salesforce's reach by allowing users to make their applications. With the expertise of Marc Benioff, we think he can help the growth of the company.
 
+***
+
 ### Bill Gates
 ![](https://i.imgur.com/aQBU9zc.jpg)
 
 Bill Gates is the co-founder of Microsoft. He founded Microsoft alongside his friend Paul Allen in 1975, which evolved into the most significant personal computer software company. During his tenure in Microsoft, Bill Gates held the positions of chairman, CEO, president, and computer software architect. He has since stepped down to become a part-time tech advisor for Microsoft and focus on his philanthropic activities. With a history as a leader, Bill Gates has been knowledgeable, reliable, and encouraging to achieve satisfactory results. These qualities we feel will fit with I.O.MOD. 
+
+***
 
 ### Andy Jassy
 ![](https://i.imgur.com/gUyLZ9m.jpg)
