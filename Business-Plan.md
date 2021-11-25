@@ -27,6 +27,9 @@ I.O.MOD is an integrated to-do list manager app that helps you organize your lif
 
 ***
 ### Shanil Kumar
+
+![](https://i.imgur.com/zJDXZ9f.jpg)
+
 Every successful business must have a dreamer who is always willing to follow the passion and believe in the idea although people out there say there is no good outcome to start up a tech company. **Shanil Kumar** is a founder and a CEO of I.O.MOD company which is an intuitive planner based on the concept of a module, a digital 'section' containing the details of a personal event or scheduled reminder in order to organize their life and time management. Shanil holds a Bachelor of Science in Computer Science at California State University, East Bay. He has spent many years doing internships as a Technology Specialist for the California Assessment of Student Performance and Progress (CAASPP) at Mt. Eden High School and as a general Technology Consultant. Moreover, Shanil used his time to self-learn and become a freelance basic IT consultant to learn and understand troubleshooting and diagnose hardware/software complications/malfunctions. Technology has been inspiring him and a motivation that makes him want to start a business with his team. He has worked really hard to get here, but this is also going to be a big job transition that is required for a journey that will likely take decades. But Shanil believes that as long as you are eager to keep chasing your passion the outcome of such efforts will be the most fulfilling to your life.
 
 ***
